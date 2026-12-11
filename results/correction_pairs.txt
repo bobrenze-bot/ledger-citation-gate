@@ -1,0 +1,42 @@
+corpus: 188 entries
+pairs:  26
+
+target          corrector        lag_d  interv  slot  cue
+2026-11-25 AM   2026-11-25 PM        0       0  cross corrected the
+2026-11-30 AM   2026-11-30 PM        0       0  cross corrected the
+2026-11-02 PM   2026-11-03 AM        1       0  cross face-saving verdict
+2026-11-28 PM   2026-11-29 AM        1       0  cross false completion
+2026-12-05 PM   2026-12-06 AM        1       0  cross was a logging gap
+2026-10-27 AM   2026-10-28 AM        1       1  same  mislabel
+2026-10-18 AM   2026-10-19 AM        1       1  same  was wrong
+2026-11-03 AM   2026-11-04 PM        1       1  cross re-verdict
+2026-11-24 PM   2026-11-25 PM        1       1  same  corrected the
+2026-12-05 AM   2026-12-06 AM        1       1  same  corrected the
+2026-10-31 AM   2026-11-02 AM        2       2  same  mislabel
+2026-11-28 PM   2026-11-30 PM        2       2  same  corrected the
+2026-11-29 AM   2026-12-01 AM        2       2  same  false completion
+2026-10-28 AM   2026-10-30 PM        2       5  cross mislabel
+2026-11-28 PM   2026-12-01 AM        3       3  cross false completion
+2026-10-24 AM   2026-10-27 AM        3       4  same  mislabel
+2026-10-31 AM   2026-11-03 PM        3       5  cross mislabel
+2026-10-27 AM   2026-10-31 AM        4       8  same  mislabel
+2026-10-31 AM   2026-11-06 PM        6      10  cross was wrong
+2026-09-13 AM   2026-09-20 AM        7      17  same  corrected the
+2026-09-04 AM   2026-09-13 AM        9      16  same  was wrong
+2026-10-16 AM   2026-10-27 AM       11      20  same  mislabel
+2026-10-25 AM   2026-11-06 AM       12      21  same  face-saving verdict
+2026-10-24 AM   2026-11-05 AM       12      21  same  face-saving verdict
+2026-10-19 AM   2026-11-03 AM       15      28  same  face-saving verdict
+2026-10-19 AM   2026-11-03 PM       15      29  cross corrected the
+
+pairs: 26
+median_lag_days: 2.0
+lag_range: [0, 15]
+median_intervening: 2.5
+intervening_range: [0, 29]
+spearman_days_vs_intervening: 0.973
+short_lag_le3: {'n': 17, 'max_intervening': 5}
+long_lag_ge6: {'n': 8, 'min_intervening': 10}
+same_slot: {'n': 15, 'median_lag': 3}
+cross_slot: {'n': 11, 'median_lag': 1}
+targets_ledgered: 26

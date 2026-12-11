@@ -1,0 +1,1318 @@
+[
+  {
+    "label": "2026-08-26 AM",
+    "ledgered": false,
+    "date_descendants": 0,
+    "phrase_descendants": 5,
+    "descendants": 5
+  },
+  {
+    "label": "2026-08-27 AM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 7,
+    "descendants": 8
+  },
+  {
+    "label": "2026-08-27 AM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 4,
+    "descendants": 5
+  },
+  {
+    "label": "2026-08-27 PM",
+    "ledgered": false,
+    "date_descendants": 1,
+    "phrase_descendants": 2,
+    "descendants": 3
+  },
+  {
+    "label": "2026-08-28 AM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 3,
+    "descendants": 5
+  },
+  {
+    "label": "2026-08-28 AM",
+    "ledgered": false,
+    "date_descendants": 2,
+    "phrase_descendants": 0,
+    "descendants": 2
+  },
+  {
+    "label": "2026-08-28 PM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 2,
+    "descendants": 3
+  },
+  {
+    "label": "2026-08-29 AM",
+    "ledgered": true,
+    "date_descendants": 0,
+    "phrase_descendants": 1,
+    "descendants": 1
+  },
+  {
+    "label": "2026-08-30 PM",
+    "ledgered": false,
+    "date_descendants": 1,
+    "phrase_descendants": 0,
+    "descendants": 1
+  },
+  {
+    "label": "2026-08-31 AM",
+    "ledgered": true,
+    "date_descendants": 0,
+    "phrase_descendants": 2,
+    "descendants": 2
+  },
+  {
+    "label": "2026-08-31 PM",
+    "ledgered": false,
+    "date_descendants": 0,
+    "phrase_descendants": 0,
+    "descendants": 0
+  },
+  {
+    "label": "2026-09-01 AM",
+    "ledgered": true,
+    "date_descendants": 4,
+    "phrase_descendants": 4,
+    "descendants": 7
+  },
+  {
+    "label": "2026-09-01 PM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 5,
+    "descendants": 7
+  },
+  {
+    "label": "2026-09-01 PM",
+    "ledgered": false,
+    "date_descendants": 2,
+    "phrase_descendants": 1,
+    "descendants": 3
+  },
+  {
+    "label": "2026-09-02 AM",
+    "ledgered": true,
+    "date_descendants": 9,
+    "phrase_descendants": 1,
+    "descendants": 9
+  },
+  {
+    "label": "2026-09-02 PM",
+    "ledgered": true,
+    "date_descendants": 8,
+    "phrase_descendants": 1,
+    "descendants": 9
+  },
+  {
+    "label": "2026-09-03",
+    "ledgered": false,
+    "date_descendants": 7,
+    "phrase_descendants": 0,
+    "descendants": 7
+  },
+  {
+    "label": "2026-09-03 AM",
+    "ledgered": true,
+    "date_descendants": 6,
+    "phrase_descendants": 2,
+    "descendants": 8
+  },
+  {
+    "label": "2026-09-04 AM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 1,
+    "descendants": 2
+  },
+  {
+    "label": "2026-09-05",
+    "ledgered": false,
+    "date_descendants": 2,
+    "phrase_descendants": 0,
+    "descendants": 2
+  },
+  {
+    "label": "2026-09-05 AM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 1,
+    "descendants": 2
+  },
+  {
+    "label": "2026-09-06",
+    "ledgered": false,
+    "date_descendants": 2,
+    "phrase_descendants": 0,
+    "descendants": 2
+  },
+  {
+    "label": "2026-09-06 AM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 4,
+    "descendants": 4
+  },
+  {
+    "label": "2026-09-07",
+    "ledgered": false,
+    "date_descendants": 5,
+    "phrase_descendants": 1,
+    "descendants": 6
+  },
+  {
+    "label": "2026-09-07 AM",
+    "ledgered": true,
+    "date_descendants": 4,
+    "phrase_descendants": 3,
+    "descendants": 4
+  },
+  {
+    "label": "2026-09-08",
+    "ledgered": false,
+    "date_descendants": 1,
+    "phrase_descendants": 0,
+    "descendants": 1
+  },
+  {
+    "label": "2026-09-08 AM",
+    "ledgered": true,
+    "date_descendants": 0,
+    "phrase_descendants": 2,
+    "descendants": 2
+  },
+  {
+    "label": "2026-09-09 AM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 1,
+    "descendants": 1
+  },
+  {
+    "label": "2026-09-10",
+    "ledgered": false,
+    "date_descendants": 3,
+    "phrase_descendants": 0,
+    "descendants": 3
+  },
+  {
+    "label": "2026-09-10 AM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 4,
+    "descendants": 6
+  },
+  {
+    "label": "2026-09-11",
+    "ledgered": false,
+    "date_descendants": 0,
+    "phrase_descendants": 0,
+    "descendants": 0
+  },
+  {
+    "label": "2026-09-11",
+    "ledgered": false,
+    "date_descendants": 0,
+    "phrase_descendants": 0,
+    "descendants": 0
+  },
+  {
+    "label": "2026-09-12",
+    "ledgered": false,
+    "date_descendants": 3,
+    "phrase_descendants": 0,
+    "descendants": 3
+  },
+  {
+    "label": "2026-09-12 AM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 1,
+    "descendants": 2
+  },
+  {
+    "label": "2026-09-12 PM",
+    "ledgered": false,
+    "date_descendants": 2,
+    "phrase_descendants": 0,
+    "descendants": 2
+  },
+  {
+    "label": "2026-09-13 AM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 1,
+    "descendants": 4
+  },
+  {
+    "label": "2026-09-13 PM",
+    "ledgered": false,
+    "date_descendants": 3,
+    "phrase_descendants": 0,
+    "descendants": 3
+  },
+  {
+    "label": "2026-09-14 PM",
+    "ledgered": false,
+    "date_descendants": 1,
+    "phrase_descendants": 0,
+    "descendants": 1
+  },
+  {
+    "label": "2026-09-14 PM",
+    "ledgered": false,
+    "date_descendants": 1,
+    "phrase_descendants": 0,
+    "descendants": 1
+  },
+  {
+    "label": "2026-09-15 AM",
+    "ledgered": true,
+    "date_descendants": 5,
+    "phrase_descendants": 2,
+    "descendants": 7
+  },
+  {
+    "label": "2026-09-15 PM",
+    "ledgered": false,
+    "date_descendants": 5,
+    "phrase_descendants": 0,
+    "descendants": 5
+  },
+  {
+    "label": "2026-09-15 PM",
+    "ledgered": false,
+    "date_descendants": 5,
+    "phrase_descendants": 1,
+    "descendants": 6
+  },
+  {
+    "label": "2026-09-16 AM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 5,
+    "descendants": 7
+  },
+  {
+    "label": "2026-09-16 PM",
+    "ledgered": false,
+    "date_descendants": 3,
+    "phrase_descendants": 1,
+    "descendants": 4
+  },
+  {
+    "label": "2026-09-16 PM",
+    "ledgered": false,
+    "date_descendants": 3,
+    "phrase_descendants": 0,
+    "descendants": 3
+  },
+  {
+    "label": "2026-09-17 AM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 2,
+    "descendants": 3
+  },
+  {
+    "label": "2026-09-17 PM",
+    "ledgered": false,
+    "date_descendants": 1,
+    "phrase_descendants": 1,
+    "descendants": 2
+  },
+  {
+    "label": "2026-09-17 PM",
+    "ledgered": false,
+    "date_descendants": 1,
+    "phrase_descendants": 0,
+    "descendants": 1
+  },
+  {
+    "label": "2026-09-18 AM",
+    "ledgered": true,
+    "date_descendants": 7,
+    "phrase_descendants": 3,
+    "descendants": 8
+  },
+  {
+    "label": "2026-09-18 PM",
+    "ledgered": false,
+    "date_descendants": 7,
+    "phrase_descendants": 0,
+    "descendants": 7
+  },
+  {
+    "label": "2026-09-18 PM",
+    "ledgered": false,
+    "date_descendants": 7,
+    "phrase_descendants": 1,
+    "descendants": 8
+  },
+  {
+    "label": "2026-09-19 AM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 3,
+    "descendants": 4
+  },
+  {
+    "label": "2026-09-19 PM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 0,
+    "descendants": 1
+  },
+  {
+    "label": "2026-09-20 AM",
+    "ledgered": true,
+    "date_descendants": 5,
+    "phrase_descendants": 4,
+    "descendants": 5
+  },
+  {
+    "label": "2026-09-20 PM",
+    "ledgered": true,
+    "date_descendants": 4,
+    "phrase_descendants": 0,
+    "descendants": 4
+  },
+  {
+    "label": "2026-09-21 AM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 2,
+    "descendants": 3
+  },
+  {
+    "label": "2026-09-21 PM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 2,
+    "descendants": 3
+  },
+  {
+    "label": "2026-09-22 AM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 2,
+    "descendants": 4
+  },
+  {
+    "label": "2026-09-22 PM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 1,
+    "descendants": 3
+  },
+  {
+    "label": "2026-09-23 AM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 2,
+    "descendants": 2
+  },
+  {
+    "label": "2026-09-23 PM",
+    "ledgered": true,
+    "date_descendants": 0,
+    "phrase_descendants": 1,
+    "descendants": 1
+  },
+  {
+    "label": "2026-09-24 AM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 3,
+    "descendants": 4
+  },
+  {
+    "label": "2026-09-24 PM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 1,
+    "descendants": 2
+  },
+  {
+    "label": "2026-09-25 AM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 10,
+    "descendants": 11
+  },
+  {
+    "label": "2026-09-25 PM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 2,
+    "descendants": 3
+  },
+  {
+    "label": "2026-09-25 PM",
+    "ledgered": true,
+    "date_descendants": 0,
+    "phrase_descendants": 0,
+    "descendants": 0
+  },
+  {
+    "label": "2026-09-26 AM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 8,
+    "descendants": 8
+  },
+  {
+    "label": "2026-09-26 PM",
+    "ledgered": true,
+    "date_descendants": 0,
+    "phrase_descendants": 0,
+    "descendants": 0
+  },
+  {
+    "label": "2026-09-27 AM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 10,
+    "descendants": 11
+  },
+  {
+    "label": "2026-09-27 PM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 4,
+    "descendants": 6
+  },
+  {
+    "label": "2026-09-28 AM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 10,
+    "descendants": 10
+  },
+  {
+    "label": "2026-09-28 PM",
+    "ledgered": true,
+    "date_descendants": 0,
+    "phrase_descendants": 2,
+    "descendants": 2
+  },
+  {
+    "label": "2026-09-29 AM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 5,
+    "descendants": 5
+  },
+  {
+    "label": "2026-09-29 PM",
+    "ledgered": true,
+    "date_descendants": 0,
+    "phrase_descendants": 0,
+    "descendants": 0
+  },
+  {
+    "label": "2026-09-30 AM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 6,
+    "descendants": 9
+  },
+  {
+    "label": "2026-09-30 PM",
+    "ledgered": false,
+    "date_descendants": 3,
+    "phrase_descendants": 1,
+    "descendants": 4
+  },
+  {
+    "label": "2026-09-30 PM",
+    "ledgered": false,
+    "date_descendants": 3,
+    "phrase_descendants": 0,
+    "descendants": 3
+  },
+  {
+    "label": "2026-10-01 AM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 4,
+    "descendants": 4
+  },
+  {
+    "label": "2026-10-01 PM",
+    "ledgered": false,
+    "date_descendants": 1,
+    "phrase_descendants": 0,
+    "descendants": 1
+  },
+  {
+    "label": "2026-10-01 PM",
+    "ledgered": false,
+    "date_descendants": 1,
+    "phrase_descendants": 0,
+    "descendants": 1
+  },
+  {
+    "label": "2026-10-02",
+    "ledgered": false,
+    "date_descendants": 0,
+    "phrase_descendants": 0,
+    "descendants": 0
+  },
+  {
+    "label": "2026-10-02 PM",
+    "ledgered": false,
+    "date_descendants": 0,
+    "phrase_descendants": 0,
+    "descendants": 0
+  },
+  {
+    "label": "2026-10-03 AM",
+    "ledgered": true,
+    "date_descendants": 0,
+    "phrase_descendants": 6,
+    "descendants": 6
+  },
+  {
+    "label": "2026-10-03 PM",
+    "ledgered": false,
+    "date_descendants": 0,
+    "phrase_descendants": 1,
+    "descendants": 1
+  },
+  {
+    "label": "2026-10-03 PM",
+    "ledgered": false,
+    "date_descendants": 0,
+    "phrase_descendants": 0,
+    "descendants": 0
+  },
+  {
+    "label": "2026-10-04 AM",
+    "ledgered": true,
+    "date_descendants": 9,
+    "phrase_descendants": 5,
+    "descendants": 11
+  },
+  {
+    "label": "2026-10-04 PM",
+    "ledgered": false,
+    "date_descendants": 9,
+    "phrase_descendants": 1,
+    "descendants": 10
+  },
+  {
+    "label": "2026-10-04 PM",
+    "ledgered": false,
+    "date_descendants": 9,
+    "phrase_descendants": 0,
+    "descendants": 9
+  },
+  {
+    "label": "2026-10-05 PM",
+    "ledgered": true,
+    "date_descendants": 0,
+    "phrase_descendants": 0,
+    "descendants": 0
+  },
+  {
+    "label": "2026-10-05 PM",
+    "ledgered": false,
+    "date_descendants": 0,
+    "phrase_descendants": 0,
+    "descendants": 0
+  },
+  {
+    "label": "2026-10-06 AM",
+    "ledgered": true,
+    "date_descendants": 4,
+    "phrase_descendants": 8,
+    "descendants": 12
+  },
+  {
+    "label": "2026-10-06 PM",
+    "ledgered": false,
+    "date_descendants": 4,
+    "phrase_descendants": 0,
+    "descendants": 4
+  },
+  {
+    "label": "2026-10-06 PM",
+    "ledgered": false,
+    "date_descendants": 4,
+    "phrase_descendants": 0,
+    "descendants": 4
+  },
+  {
+    "label": "2026-10-07 AM",
+    "ledgered": true,
+    "date_descendants": 0,
+    "phrase_descendants": 3,
+    "descendants": 3
+  },
+  {
+    "label": "2026-10-07 PM",
+    "ledgered": false,
+    "date_descendants": 0,
+    "phrase_descendants": 0,
+    "descendants": 0
+  },
+  {
+    "label": "2026-10-07 PM",
+    "ledgered": false,
+    "date_descendants": 0,
+    "phrase_descendants": 0,
+    "descendants": 0
+  },
+  {
+    "label": "2026-10-08 AM",
+    "ledgered": true,
+    "date_descendants": 0,
+    "phrase_descendants": 2,
+    "descendants": 2
+  },
+  {
+    "label": "2026-10-08 PM",
+    "ledgered": false,
+    "date_descendants": 0,
+    "phrase_descendants": 0,
+    "descendants": 0
+  },
+  {
+    "label": "2026-10-08 PM",
+    "ledgered": false,
+    "date_descendants": 0,
+    "phrase_descendants": 0,
+    "descendants": 0
+  },
+  {
+    "label": "2026-10-09 AM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 6,
+    "descendants": 8
+  },
+  {
+    "label": "2026-10-09 PM",
+    "ledgered": false,
+    "date_descendants": 3,
+    "phrase_descendants": 1,
+    "descendants": 4
+  },
+  {
+    "label": "2026-10-09 PM",
+    "ledgered": false,
+    "date_descendants": 3,
+    "phrase_descendants": 0,
+    "descendants": 3
+  },
+  {
+    "label": "2026-10-10 PM",
+    "ledgered": false,
+    "date_descendants": 0,
+    "phrase_descendants": 0,
+    "descendants": 0
+  },
+  {
+    "label": "2026-10-10 PM",
+    "ledgered": false,
+    "date_descendants": 0,
+    "phrase_descendants": 0,
+    "descendants": 0
+  },
+  {
+    "label": "2026-10-11 AM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 9,
+    "descendants": 11
+  },
+  {
+    "label": "2026-10-11 PM",
+    "ledgered": false,
+    "date_descendants": 3,
+    "phrase_descendants": 0,
+    "descendants": 3
+  },
+  {
+    "label": "2026-10-11 PM",
+    "ledgered": false,
+    "date_descendants": 3,
+    "phrase_descendants": 0,
+    "descendants": 3
+  },
+  {
+    "label": "2026-10-12 AM",
+    "ledgered": true,
+    "date_descendants": 4,
+    "phrase_descendants": 7,
+    "descendants": 8
+  },
+  {
+    "label": "2026-10-12 PM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 6,
+    "descendants": 9
+  },
+  {
+    "label": "2026-10-12 PM",
+    "ledgered": false,
+    "date_descendants": 3,
+    "phrase_descendants": 0,
+    "descendants": 3
+  },
+  {
+    "label": "2026-10-13 AM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 8,
+    "descendants": 8
+  },
+  {
+    "label": "2026-10-13 PM",
+    "ledgered": false,
+    "date_descendants": 3,
+    "phrase_descendants": 1,
+    "descendants": 4
+  },
+  {
+    "label": "2026-10-13 PM",
+    "ledgered": false,
+    "date_descendants": 3,
+    "phrase_descendants": 0,
+    "descendants": 3
+  },
+  {
+    "label": "2026-10-14",
+    "ledgered": false,
+    "date_descendants": 2,
+    "phrase_descendants": 0,
+    "descendants": 2
+  },
+  {
+    "label": "2026-10-14 AM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 50,
+    "descendants": 50
+  },
+  {
+    "label": "2026-10-14 PM",
+    "ledgered": false,
+    "date_descendants": 1,
+    "phrase_descendants": 0,
+    "descendants": 1
+  },
+  {
+    "label": "2026-10-15 AM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 48,
+    "descendants": 48
+  },
+  {
+    "label": "2026-10-15 PM",
+    "ledgered": false,
+    "date_descendants": 1,
+    "phrase_descendants": 0,
+    "descendants": 1
+  },
+  {
+    "label": "2026-10-15 PM",
+    "ledgered": false,
+    "date_descendants": 1,
+    "phrase_descendants": 0,
+    "descendants": 1
+  },
+  {
+    "label": "2026-10-16 AM",
+    "ledgered": true,
+    "date_descendants": 11,
+    "phrase_descendants": 10,
+    "descendants": 16
+  },
+  {
+    "label": "2026-10-16 PM",
+    "ledgered": true,
+    "date_descendants": 10,
+    "phrase_descendants": 10,
+    "descendants": 18
+  },
+  {
+    "label": "2026-10-17 AM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 11,
+    "descendants": 11
+  },
+  {
+    "label": "2026-10-17 PM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 4,
+    "descendants": 5
+  },
+  {
+    "label": "2026-10-18 AM",
+    "ledgered": true,
+    "date_descendants": 6,
+    "phrase_descendants": 46,
+    "descendants": 48
+  },
+  {
+    "label": "2026-10-18 PM",
+    "ledgered": true,
+    "date_descendants": 6,
+    "phrase_descendants": 3,
+    "descendants": 7
+  },
+  {
+    "label": "2026-10-19 AM",
+    "ledgered": true,
+    "date_descendants": 14,
+    "phrase_descendants": 45,
+    "descendants": 48
+  },
+  {
+    "label": "2026-10-19 PM",
+    "ledgered": true,
+    "date_descendants": 12,
+    "phrase_descendants": 5,
+    "descendants": 14
+  },
+  {
+    "label": "2026-10-20 AM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 44,
+    "descendants": 45
+  },
+  {
+    "label": "2026-10-20 PM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 1,
+    "descendants": 2
+  },
+  {
+    "label": "2026-10-21 AM",
+    "ledgered": true,
+    "date_descendants": 8,
+    "phrase_descendants": 44,
+    "descendants": 44
+  },
+  {
+    "label": "2026-10-21 PM",
+    "ledgered": true,
+    "date_descendants": 7,
+    "phrase_descendants": 7,
+    "descendants": 9
+  },
+  {
+    "label": "2026-10-22 AM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 40,
+    "descendants": 40
+  },
+  {
+    "label": "2026-10-22 PM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 39,
+    "descendants": 39
+  },
+  {
+    "label": "2026-10-23 AM",
+    "ledgered": true,
+    "date_descendants": 4,
+    "phrase_descendants": 40,
+    "descendants": 41
+  },
+  {
+    "label": "2026-10-23 PM",
+    "ledgered": true,
+    "date_descendants": 4,
+    "phrase_descendants": 38,
+    "descendants": 39
+  },
+  {
+    "label": "2026-10-24 AM",
+    "ledgered": true,
+    "date_descendants": 8,
+    "phrase_descendants": 38,
+    "descendants": 38
+  },
+  {
+    "label": "2026-10-24 PM",
+    "ledgered": true,
+    "date_descendants": 8,
+    "phrase_descendants": 38,
+    "descendants": 38
+  },
+  {
+    "label": "2026-10-25 AM",
+    "ledgered": true,
+    "date_descendants": 8,
+    "phrase_descendants": 16,
+    "descendants": 19
+  },
+  {
+    "label": "2026-10-25 PM",
+    "ledgered": true,
+    "date_descendants": 7,
+    "phrase_descendants": 7,
+    "descendants": 12
+  },
+  {
+    "label": "2026-10-26 PM",
+    "ledgered": true,
+    "date_descendants": 0,
+    "phrase_descendants": 35,
+    "descendants": 35
+  },
+  {
+    "label": "2026-10-27 AM",
+    "ledgered": true,
+    "date_descendants": 6,
+    "phrase_descendants": 34,
+    "descendants": 36
+  },
+  {
+    "label": "2026-10-27 PM",
+    "ledgered": true,
+    "date_descendants": 5,
+    "phrase_descendants": 4,
+    "descendants": 6
+  },
+  {
+    "label": "2026-10-28 AM",
+    "ledgered": true,
+    "date_descendants": 6,
+    "phrase_descendants": 32,
+    "descendants": 35
+  },
+  {
+    "label": "2026-10-28 PM",
+    "ledgered": true,
+    "date_descendants": 5,
+    "phrase_descendants": 3,
+    "descendants": 7
+  },
+  {
+    "label": "2026-10-29 AM",
+    "ledgered": true,
+    "date_descendants": 5,
+    "phrase_descendants": 32,
+    "descendants": 34
+  },
+  {
+    "label": "2026-10-29 PM",
+    "ledgered": true,
+    "date_descendants": 4,
+    "phrase_descendants": 12,
+    "descendants": 15
+  },
+  {
+    "label": "2026-10-29 PM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 1,
+    "descendants": 4
+  },
+  {
+    "label": "2026-10-30 AM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 31,
+    "descendants": 32
+  },
+  {
+    "label": "2026-10-30 PM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 31,
+    "descendants": 31
+  },
+  {
+    "label": "2026-10-31 AM",
+    "ledgered": true,
+    "date_descendants": 7,
+    "phrase_descendants": 28,
+    "descendants": 31
+  },
+  {
+    "label": "2026-10-31 PM",
+    "ledgered": true,
+    "date_descendants": 6,
+    "phrase_descendants": 1,
+    "descendants": 6
+  },
+  {
+    "label": "2026-11-01 PM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 2,
+    "descendants": 3
+  },
+  {
+    "label": "2026-11-02 AM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 30,
+    "descendants": 30
+  },
+  {
+    "label": "2026-11-02 PM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 29,
+    "descendants": 29
+  },
+  {
+    "label": "2026-11-03 AM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 29,
+    "descendants": 29
+  },
+  {
+    "label": "2026-11-03 PM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 27,
+    "descendants": 27
+  },
+  {
+    "label": "2026-11-04 PM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 14,
+    "descendants": 15
+  },
+  {
+    "label": "2026-11-05 AM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 26,
+    "descendants": 26
+  },
+  {
+    "label": "2026-11-05 PM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 25,
+    "descendants": 25
+  },
+  {
+    "label": "2026-11-06 AM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 24,
+    "descendants": 24
+  },
+  {
+    "label": "2026-11-06 PM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 23,
+    "descendants": 23
+  },
+  {
+    "label": "2026-11-07 AM",
+    "ledgered": true,
+    "date_descendants": 7,
+    "phrase_descendants": 22,
+    "descendants": 22
+  },
+  {
+    "label": "2026-11-07 PM",
+    "ledgered": true,
+    "date_descendants": 5,
+    "phrase_descendants": 21,
+    "descendants": 21
+  },
+  {
+    "label": "2026-11-08 AM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 19,
+    "descendants": 19
+  },
+  {
+    "label": "2026-11-08 PM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 19,
+    "descendants": 19
+  },
+  {
+    "label": "2026-11-09 AM",
+    "ledgered": true,
+    "date_descendants": 13,
+    "phrase_descendants": 18,
+    "descendants": 19
+  },
+  {
+    "label": "2026-11-09 PM",
+    "ledgered": true,
+    "date_descendants": 12,
+    "phrase_descendants": 16,
+    "descendants": 18
+  },
+  {
+    "label": "2026-11-14 PM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 15,
+    "descendants": 16
+  },
+  {
+    "label": "2026-11-15 AM",
+    "ledgered": true,
+    "date_descendants": 5,
+    "phrase_descendants": 14,
+    "descendants": 16
+  },
+  {
+    "label": "2026-11-24 PM",
+    "ledgered": true,
+    "date_descendants": 4,
+    "phrase_descendants": 14,
+    "descendants": 16
+  },
+  {
+    "label": "2026-11-25 AM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 13,
+    "descendants": 13
+  },
+  {
+    "label": "2026-11-25 PM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 12,
+    "descendants": 12
+  },
+  {
+    "label": "2026-11-26 AM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 12,
+    "descendants": 14
+  },
+  {
+    "label": "2026-11-26 PM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 10,
+    "descendants": 12
+  },
+  {
+    "label": "2026-11-26 PM",
+    "ledgered": false,
+    "date_descendants": 2,
+    "phrase_descendants": 0,
+    "descendants": 2
+  },
+  {
+    "label": "2026-11-27 AM",
+    "ledgered": true,
+    "date_descendants": 6,
+    "phrase_descendants": 10,
+    "descendants": 10
+  },
+  {
+    "label": "2026-11-27 PM",
+    "ledgered": true,
+    "date_descendants": 4,
+    "phrase_descendants": 9,
+    "descendants": 9
+  },
+  {
+    "label": "2026-11-27 PM",
+    "ledgered": false,
+    "date_descendants": 3,
+    "phrase_descendants": 0,
+    "descendants": 3
+  },
+  {
+    "label": "2026-11-28 AM",
+    "ledgered": true,
+    "date_descendants": 4,
+    "phrase_descendants": 7,
+    "descendants": 7
+  },
+  {
+    "label": "2026-11-28 PM",
+    "ledgered": true,
+    "date_descendants": 4,
+    "phrase_descendants": 6,
+    "descendants": 6
+  },
+  {
+    "label": "2026-11-29 AM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 5,
+    "descendants": 5
+  },
+  {
+    "label": "2026-11-30 AM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 4,
+    "descendants": 4
+  },
+  {
+    "label": "2026-11-30 PM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 3,
+    "descendants": 3
+  },
+  {
+    "label": "2026-12-01 AM",
+    "ledgered": true,
+    "date_descendants": 4,
+    "phrase_descendants": 2,
+    "descendants": 4
+  },
+  {
+    "label": "2026-12-05 AM",
+    "ledgered": true,
+    "date_descendants": 3,
+    "phrase_descendants": 1,
+    "descendants": 3
+  },
+  {
+    "label": "2026-12-05 PM",
+    "ledgered": true,
+    "date_descendants": 2,
+    "phrase_descendants": 1,
+    "descendants": 2
+  },
+  {
+    "label": "2026-12-06 AM",
+    "ledgered": true,
+    "date_descendants": 1,
+    "phrase_descendants": 1,
+    "descendants": 1
+  },
+  {
+    "label": "2026-12-10 PM",
+    "ledgered": true,
+    "date_descendants": 0,
+    "phrase_descendants": 0,
+    "descendants": 0
+  }
+]
