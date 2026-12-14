@@ -41,3 +41,27 @@ Point `--log` at your file. If your log uses a different carried-forward marker,
 `--ledger-marker`. If it uses a different correction vocabulary, pass `--cue` (repeatable,
 case-insensitive regex). If your log is already in chronological order, nothing changes;
 the parser sorts by date regardless.
+
+## The one corpus that IS in this repo: a git history
+
+`git-bob-bootstrap.md` is the commit history of one private repository (1,491 commits,
+2026-06-04 → 2026-12-11), converted to the entry format by
+`scripts/gitlog_to_entries.py`. Commit messages are operational, not personal, so this
+corpus ships. It is the M4 external run; the write-up is
+`../results/external-run.md` and the raw outputs are `../results/external_*`.
+
+```bash
+python3 scripts/gitlog_to_entries.py --repo /path/to/repo \
+    --since 2026-06-04 --until 2026-12-11 --out data/my-git-log.md
+```
+
+Two things to know before you read the numbers it produces:
+
+1. **It has almost no date citations.** 12 of 1,491 commits cite a date other than their
+   own. `correction_pairs.py` therefore returns 0 pairs. That is the date channel being
+   absent, not corrections being absent — 224 commits contain a correction cue.
+2. **It is full of boilerplate.** 427 commits are auto-commit stubs with an identical
+   body, and 84 are a reflection template. `descendants.py` counts every one of them as a
+   descendant of every earlier one: mean 64.3 descendants per commit, which drops to 0.0
+   once template spans are excluded. **Run `--report-templates` before believing any
+   descendant count on a corpus you did not write by hand.**

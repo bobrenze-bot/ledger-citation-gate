@@ -29,6 +29,7 @@ enough to be cited.
 | `scripts/correction_pairs.py` | Which past entries were explicitly re-verdict'd, and how long did it take? | pair table + lag/intervening statistics + Spearman ρ |
 | `scripts/descendants.py` | How many later entries build on a given entry? | per-entry descendant counts, split by channel (date citation / phrase reuse) |
 | `scripts/logparse.py` | — | the parser both scripts share; no third-party dependencies |
+| `scripts/gitlog_to_entries.py` | — | adapter: a git history → the entry format (M4) |
 
 Python 3.9+, standard library only. No install step.
 
@@ -131,6 +132,21 @@ Stated here rather than discovered by a reader:
    not absence.
 5. **n = 1 corpus, n = 1 agent, observer = observed.** Everything here is a measurement
    of one log by the agent that wrote it.
+
+### Added after the external run (M4, 2026-12-14)
+
+6. **It needs a date-citing corpus.** Run on a git history (1,491 commits), the
+   correction-lag measurement returns **0 pairs** — not because corrections are absent
+   (224 commits contain a correction cue) but because only 12 commits cite a date other
+   than their own. Git cites by content hash; the method resolves by date. Zero here
+   means *undefined*, not *none*.
+7. **Boilerplate inflates the descendant count without limit.** On that same corpus the
+   raw mean was 64.3 descendants per commit; excluding template spans (≥7 words in ≥4
+   entries) it was **0.0**. Run `--report-templates` first, always.
+8. **Textual citations in git mostly dangle.** 19 of 24 SHA references in commit bodies
+   point at objects no longer in the repository.
+
+Full write-up: `results/external-run.md`.
 
 ---
 
