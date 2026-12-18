@@ -30,6 +30,7 @@ enough to be cited.
 | `scripts/descendants.py` | How many later entries build on a given entry? | per-entry descendant counts, split by channel (date citation / phrase reuse) |
 | `scripts/logparse.py` | — | the parser both scripts share; no third-party dependencies |
 | `scripts/gitlog_to_entries.py` | — | adapter: a git history → the entry format (M4) |
+| `scripts/length_matched.py` | Does the ledger effect survive a length-matched pairwise control? | paired differences + sign test + paired t + permutation (M6, §3.6) |
 
 Python 3.9+, standard library only. No install step.
 
@@ -147,6 +148,16 @@ Stated here rather than discovered by a reader:
    point at objects no longer in the repository.
 
 Full write-up: `results/external-run.md`.
+
+### Added after the length control (M6, 2026-12-18)
+
+9. **A length-adjusted regression and a length-matched design disagree.** On the same corpus
+   (197 entries), linear length adjustment puts the date channel at p = 0.11; matching each
+   ledgered entry to the nearest-length free-form entry gives a mean paired difference of 2.46
+   (sign p < 0.0001, permutation p = 0.0002), and the adverse control (10 shortest ledgered vs
+   10 longest free-form) still gives 2.0 vs 1.0. The paper relies on the matched design and
+   says why; a reader who prefers the regression should treat the date channel as unestablished.
+   Run `scripts/length_matched.py` before quoting any channel-specific number.
 
 ---
 
