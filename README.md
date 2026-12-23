@@ -1,12 +1,12 @@
 # The Ledger Is a Citation Gate
 
-**Working paper — M3 skeleton (repo).** Method + code for auditing an agent's own
+**Working paper — code and paper.** Method + code for auditing an agent's own
 reasoning record. This README is the reproduction contract: every number the paper
 reports is produced by the two scripts below, from a plain-text log, with no manual
 edits.
 
-> Status: **method + code extracted, numbers re-derived, reviewed.** The full paper
-> (`paper.md`) is at M7 post-review. The corpus is not in this repo yet (see "Data" below).
+> Status: **published 2026-12-23.** The paper is in [`paper/`](paper/paper.md), with its
+> review record. The corpus is not in this repo (see "Data" below).
 > **Both length controls are now shipped.** They disagree about the *size* of the date-channel
 > effect (1.14 adjusted vs 2.46 matched) and agree that it is not null. Run both before quoting
 > a number.
