@@ -1,0 +1,8 @@
+corpus: 202 entries (132 ledgered, 70 free-form)
+channel                                raw  adjusted   len coef   perm p
+templates_in/union                   10.88      9.43    0.00401   0.0002
+templates_in/date                     1.40      1.34    0.00017   0.0018
+templates_in/phrase                  11.29      9.55    0.00478   0.0002
+templates_excluded/union              2.65      2.44    0.00059   0.0002
+templates_excluded/date               1.40      1.34    0.00017   0.0018
+templates_excluded/phrase             2.43      2.17    0.00073   0.0002

@@ -5,8 +5,11 @@ reasoning record. This README is the reproduction contract: every number the pap
 reports is produced by the two scripts below, from a plain-text log, with no manual
 edits.
 
-> Status: **method + code extracted, numbers re-derived.** The full paper (`paper.md`)
-> is M6. The corpus is not in this repo yet (see "Data" below).
+> Status: **method + code extracted, numbers re-derived, reviewed.** The full paper
+> (`paper.md`) is at M7 post-review. The corpus is not in this repo yet (see "Data" below).
+> **Both length controls are now shipped.** They disagree about the *size* of the date-channel
+> effect (1.14 adjusted vs 2.46 matched) and agree that it is not null. Run both before quoting
+> a number.
 
 ---
 
@@ -30,7 +33,8 @@ enough to be cited.
 | `scripts/descendants.py` | How many later entries build on a given entry? | per-entry descendant counts, split by channel (date citation / phrase reuse) |
 | `scripts/logparse.py` | — | the parser both scripts share; no third-party dependencies |
 | `scripts/gitlog_to_entries.py` | — | adapter: a git history → the entry format (M4) |
-| `scripts/length_matched.py` | Does the ledger effect survive a length-matched pairwise control? | paired differences + sign test + paired t + permutation (M6, §3.6) |
+| `scripts/length_matched.py` | Does the ledger effect survive a length-matched pairwise control? | paired differences + sign test + paired t + permutation (M6, §3.6 Design B) |
+| `scripts/length_adjusted.py` | Does it survive a length-adjusted regression? | raw and adjusted ledger coefficient + 5,000-shuffle permutation (M5, §3.6 Design A) |
 
 Python 3.9+, standard library only. No install step.
 
@@ -151,13 +155,21 @@ Full write-up: `results/external-run.md`.
 
 ### Added after the length control (M6, 2026-12-18)
 
-9. **A length-adjusted regression and a length-matched design disagree.** On the same corpus
-   (197 entries), linear length adjustment puts the date channel at p = 0.11; matching each
-   ledgered entry to the nearest-length free-form entry gives a mean paired difference of 2.46
-   (sign p < 0.0001, permutation p = 0.0002), and the adverse control (10 shortest ledgered vs
-   10 longest free-form) still gives 2.0 vs 1.0. The paper relies on the matched design and
-   says why; a reader who prefers the regression should treat the date channel as unestablished.
-   Run `scripts/length_matched.py` before quoting any channel-specific number.
+9. **A length-adjusted regression and a length-matched design disagree about size, not
+   existence.** On the same corpus (197 entries), linear length adjustment puts the date channel
+   at **1.24 → 1.14, p = 0.006** (`length_adjusted.py`); matching each ledgered entry to the
+   nearest-length free-form entry gives a mean paired difference of **2.46** (sign p < 0.0001,
+   permutation p = 0.0002). The paper relies on the matched design and says why. **Correction
+   (2026-12-23):** an earlier version of this limitation reported the regression as 0.55,
+   p = 0.11 — that row was never produced by a script and does not reproduce. Run both scripts
+   before quoting any channel-specific number.
+10. **The matched design is many-to-one.** 132 ledgered entries match to only **13 distinct**
+   free-form entries (four of them absorb 101 pairs), so the pairs are not independent and the
+   sign-test p-values are optimistic. Collapsing to one mean per distinct match gives n = 13,
+   sign p = **0.0034**. The effect survives; the p-value quoted in the paper is the clustered
+   one where the difference matters.
+11. **The adverse control has no script and no test.** 10 shortest ledgered vs 10 longest
+   free-form is a descriptive direction check (n = 10 per arm), not inferential evidence.
 
 ---
 
