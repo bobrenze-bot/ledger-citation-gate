@@ -1,0 +1,42 @@
+# Re-run 2026-12-25 (M8 post-publication drift check)
+# corpus: 206 headers, 204 parsed entries, 132 ledgered / 72 free-form
+
+## descendants.py --all (medians)
+entries 204 ledgered 132 free 72
+descendants          L median   8.0  F median   1.0   L mean  13.11  F mean   2.18
+date_descendants     L median   3.0  F median   1.0   L mean   3.32  F mean   1.86
+phrase_descendants   L median   5.0  F median   0.0   L mean  11.61  F mean   0.33
+
+## correction_pairs.py
+
+pairs: 26
+median_lag_days: 2.0
+lag_range: [0, 15]
+median_intervening: 2.5
+intervening_range: [0, 29]
+spearman_days_vs_intervening: 0.973
+short_lag_le3: {'n': 17, 'max_intervening': 5}
+long_lag_ge6: {'n': 8, 'min_intervening': 10}
+same_slot: {'n': 15, 'median_lag': 3}
+cross_slot: {'n': 11, 'median_lag': 1}
+targets_ledgered: 26
+
+## length_matched.py
+corpus: 204 entries (132 ledgered, 72 free-form)
+channel                              n    mean   med  L>F  F>L  tie   sign p     t p  perm p
+templates_in/union                 132   11.97   7.0  120    7    5   0.0000  0.0000  0.0002
+templates_in/date                  132    2.53   2.0  102   14   16   0.0000  0.0000  0.0002
+templates_in/phrase                132   11.12   5.0  115    5   12   0.0000  0.0000  0.0002
+templates_excluded/union           132    3.89   3.0  114    7   11   0.0000  0.0000  0.0002
+templates_excluded/date            132    2.53   2.0  102   14   16   0.0000  0.0000  0.0002
+templates_excluded/phrase          132    2.42   2.0  115    2   15   0.0000  0.0000  0.0002
+
+## length_adjusted.py
+corpus: 204 entries (132 ledgered, 72 free-form)
+channel                                raw  adjusted   len coef   perm p
+templates_in/union                   10.93      9.53    0.00393   0.0002
+templates_in/date                     1.46      1.42    0.00011   0.0006
+templates_in/phrase                  11.28      9.57    0.00476   0.0002
+templates_excluded/union              2.70      2.51    0.00053   0.0002
+templates_excluded/date               1.46      1.42    0.00011   0.0006
+templates_excluded/phrase             2.43      2.17    0.00074   0.0002

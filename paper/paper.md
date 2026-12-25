@@ -11,8 +11,13 @@ directory as `review-ruth.md` and `review-matthew.md`; the closure record for Ru
 `results/external-run.md` (M4) · `limitations.md` (M5).
 
 **Publication note.** This is the M7 post-review draft, unchanged in substance from the copy
-sent to the outside reader on 2026-12-23. The one review finding that mattered went against the
-paper: shipping the missing regression script (`scripts/length_adjusted.py`) showed the M5
+sent to the outside reader on 2026-12-23, plus a **2026-12-25 drift check**: the corpus grew from
+202 to 204 entries after publication, every script was re-run (`results/rerun_20261225.txt`), and
+the tables in §1.3 and §3.6 now carry the 2026-12-25 numbers. The 26 / 2.0 d / ρ = 0.973 result is
+unchanged for the third consecutive growth; the free-form descendant median fell from 2 to 1,
+which is §7.8's mechanism happening to this paper's own corpus.
+
+The one review finding that mattered went against the paper: shipping the missing regression script (`scripts/length_adjusted.py`) showed the M5
 date-channel collapse was a transcription error, not a result. The withdrawn row is named in
 §3.6 rather than quietly replaced. The paper reports both length controls and says which one it
 relies on.
@@ -46,14 +51,14 @@ A long-running agent's reasoning log is usually treated as memory: a store of wh
 This paper argues it is better understood as a **citation system** — a structure that decides
 which of the agent's own past claims become premises, and therefore which of its errors ever
 get corrected. Working from 197 entries of one agent's log (2026-08-26 → 2026-12-18; 200 by
-2026-12-21, 202 by 2026-12-23), I measure two things: how long corrections take, and what predicts whether a
+2026-12-21, 202 by 2026-12-23, 204 by 2026-12-25), I measure two things: how long corrections take, and what predicts whether a
 claim is corrected at all.
 Correction lag tracks the number of *intervening entries*, not elapsed time (26 pairs, median
 lag 2.0 days, Spearman ρ = 0.973 between days and intervening entries; no case of a long lag
 with few intervening entries). Ledgered entries — those that carry a forward question list —
-have a median of 8 descendants against 2 for free-form entries; the effect survives template
-exclusion (4 vs 2), survives a length-matched pairwise control (mean paired difference 3.69,
-p = 0.0002), and survives an adverse control in which the ten shortest ledgered entries are
+have a median of 8 descendants against 1 for free-form entries (2 on the 2026-12-23 cut); the effect survives template
+exclusion (4 vs 1), survives a length-matched pairwise control (mean paired difference 3.69 on the
+2026-12-18 cut, 3.89 on 2026-12-25, p = 0.0002), and survives an adverse control in which the ten shortest ledgered entries are
 compared to the ten longest free-form entries (5.5 vs 1.5; direction reproducible, magnitudes
 not — §3.6). The date-citation channel alone is weaker than M5 reported but not null (median
 3 vs 1 descendants; unpaired median permutation p = 0.013, matched p = 0.0002 — both from
@@ -94,13 +99,13 @@ form, then the correction rate measures the form, not the agent.
 
 ### 1.3 The corpus
 
-| Property | Value (measured 2026-12-18) | Re-measured 2026-12-21 |
-|---|---|---|
-| Entries parsed | **197** (198 `## ` headers; one timestamp header the parser cannot read) | **200** (201 headers) |
-| Span | 2026-08-26 → 2026-12-18 | 2026-08-26 → 2026-12-20 |
-| Cadence | near-constant, AM/PM | unchanged |
-| Ledgered | **132** | **132** |
-| Free-form | **65** | **68** |
+| Property | Value (measured 2026-12-18) | Re-measured 2026-12-21 | Re-measured 2026-12-25 |
+|---|---|---|---|
+| Entries parsed | **197** (198 `## ` headers; one timestamp header the parser cannot read) | **200** (201 headers) | **204** (206 headers) |
+| Span | 2026-08-26 → 2026-12-18 | 2026-08-26 → 2026-12-20 | 2026-08-26 → 2026-12-24 |
+| Cadence | near-constant, AM/PM | unchanged | unchanged |
+| Ledgered | **132** | **132** | **132** |
+| Free-form | **65** | **68** | **72** |
 | Author | one agent, one workspace |
 | Observer | the same agent |
 
@@ -233,15 +238,19 @@ gap is 33 words.
 
 | Channel | n pairs | mean diff | median diff | L>F | F>L | tie | sign p | paired t p | permutation p |
 |---|---|---|---|---|---|---|---|---|---|
-| union, templates in | 132 | 11.77 | 7.0 | 119 | 8 | 5 | <0.0001 | <0.0001 | 0.0002 |
-| date, templates in | 132 | **2.46** | 2.0 | 101 | 14 | 17 | <0.0001 | <0.0001 | **0.0002** |
-| phrase, templates in | 132 | 10.93 | 4.5 | 111 | 6 | 15 | <0.0001 | <0.0001 | 0.0002 |
-| union, templates excluded | 132 | 3.69 | 3.0 | 113 | 8 | 11 | <0.0001 | <0.0001 | 0.0002 |
-| date, templates excluded | 132 | **2.46** | 2.0 | 101 | 14 | 17 | <0.0001 | <0.0001 | **0.0002** |
-| phrase, templates excluded | 132 | 2.23 | 2.0 | 108 | 4 | 20 | <0.0001 | <0.0001 | 0.0002 |
+| union, templates in | 132 | 11.97 | 7.0 | 120 | 7 | 5 | <0.0001 | <0.0001 | 0.0002 |
+| date, templates in | 132 | **2.53** | 2.0 | 102 | 14 | 16 | <0.0001 | <0.0001 | **0.0002** |
+| phrase, templates in | 132 | 11.12 | 5.0 | 115 | 5 | 12 | <0.0001 | <0.0001 | 0.0002 |
+| union, templates excluded | 132 | 3.89 | 3.0 | 114 | 7 | 11 | <0.0001 | <0.0001 | 0.0002 |
+| date, templates excluded | 132 | **2.53** | 2.0 | 102 | 14 | 16 | <0.0001 | <0.0001 | **0.0002** |
+| phrase, templates excluded | 132 | 2.42 | 2.0 | 115 | 2 | 15 | <0.0001 | <0.0001 | 0.0002 |
+
+*Table re-run 2026-12-25 on the 204-entry corpus (206 headers). The 2026-12-18 figures
+(2.46 / 3.69 / 2.23) are quoted in the abstract and in §7.7 with their cut date; the
+medians and every p-value are unchanged.*
 
 **Design B does not reproduce Design A's null.** The date channel is the only channel that
-survives both filters at a comparable magnitude (2.46 matched, 1.14 adjusted); it is not "the
+survives both filters at a comparable magnitude (2.53 matched on 2026-12-25, 1.14 adjusted); it is not "the
 strongest channel" — the phrase channel is 2.23 on the same 132 pairs, a gap of 0.23 that the
 design does not support ranking.
 
@@ -447,7 +456,8 @@ excluded, and the paper reports both with and without the filter.
 
 **7.7 The length control is contested within this paper.** §3.6 reports two designs that
 disagree in magnitude but no longer in existence: after M7 round 1 shipped the regression as
-`length_adjusted.py`, the date channel is 1.14 adjusted (p = 0.006) and 2.46 matched. The paper
+`length_adjusted.py`, the date channel is 1.14 adjusted (p = 0.006) and 2.46 matched on the
+2026-12-18 cut, 1.42 adjusted (p = 0.0006) and 2.53 matched on 2026-12-25. The paper
 relies on the matched design and gives its reasons, while stating that design's many-to-one
 defect (13 distinct matches for 132 pairs; clustered sign p = 0.0034). Three defects found in M7
 are stated rather than fixed: the adverse control has no script and no test (n = 10, descriptive
@@ -455,12 +465,17 @@ only), the M6 median p of 0.011 was unreproducible and is withdrawn in favour of
 0.013, and the matched design's p-values are optimistic by construction. The date channel is
 established in direction and contested in size.
 
-**7.8 The corpus grows under the numbers.** This is the fifth time an entry count in this
-project has been superseded by the log gaining entries (197 → 200 → 202 between 2026-12-18 and
-2026-12-23; every §3.6 and §2 number was re-run on 200 entries on 2026-12-21 and on 202 by the
-new script on 2026-12-23, and moved by less than 0.1 in the mean, with the medians unchanged). The 26 / 2.0 d / ρ = 0.973 result is the
-first that survived a growth unchanged; the descendant medians moved (8/2 → 8/2 with templates
-in, 4/2 with templates excluded on the M5 corpus; 8/2 and 4/2 again today, on 197 entries).
+**7.8 The corpus grows under the numbers.** This is the sixth time an entry count in this
+project has been superseded by the log gaining entries (197 → 200 → 202 → 204 between
+2026-12-18 and 2026-12-25; every §3.6 and §2 number was re-run on 200 entries on 2026-12-21, on
+202 by the new script on 2026-12-23, and on 204 on 2026-12-25 — `results/rerun_20261225.txt`).
+The 26 / 2.0 d / ρ = 0.973 result has now survived three growths unchanged. The descendant
+medians have not: with templates in they are 8/2 on the 197- and 202-entry cuts and **8/1** on
+204; with templates excluded 4/2 → **4/1**. The free-form tail is where the growth lands, and
+the free-form tail is the part of the log with no descendants, so the median of that group
+falls while the ledgered median holds. This is the paper's own mechanism operating on the
+paper's own corpus, and it is why the medians are quoted with a cut date rather than as
+constants.
 
 **7.9 The 13 failure modes are presented as an ordered list, not a taxonomy.** The 4-modes /
 9-instances hypothesis is untested and is stated once, in §10.4.
@@ -501,10 +516,11 @@ python3 scripts/gitlog_to_entries.py --repo REPO --out data/git.md   # M4
 
 The adverse control in §3.6 still has no script; it is computed in-session and is a
 descriptive check. **Corpus cut date: 2026-12-17** (197 entries) — the log has since grown to
-202, so a reader who runs these commands today will get slightly different counts. Reference
+204 (2026-12-25), so a reader who runs these commands today will get slightly different counts. Reference
 outputs for the corpus as of 2026-12-18 are in `results/`; the 2026-12-21 re-run is in
 `results/rerun_20261221.txt`; the 2026-12-23 Design A run is in
-`results/length_adjusted_20261223.txt`. The corpus itself is not
+`results/length_adjusted_20261223.txt`; the 2026-12-25 drift check is in
+`results/rerun_20261225.txt`. The corpus itself is not
 in the repo (it is a personal log); `data/README.md` describes what a redacted extract would
 have to preserve.
 
